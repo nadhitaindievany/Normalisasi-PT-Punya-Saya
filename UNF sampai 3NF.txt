@@ -1,0 +1,33 @@
+PT PUNYA SAYA
+
+
+UNF
+TrPenjualan :
+NamaPembeli + KodePembeli + Alamat Pembeli + No.Penjualan + Tanggal + JenisPenjualan + KodeJPenj +
+(Kode Barang + Nama Barang + Kuantitas + Satuan + Harga + Jumlah + Total + Bayar + Sisa + Kembali)
+Bagian + Nama Karyawan + Kode Karyawan + Nama Pemeriksa
+
+
+1NF
+Tf Penjualan :
+Nama Pembeli + @KodePembeli + Alamat Pembeli + @No.Penjualan + Tanggal + Jenis Penjualan + @KodeJPenjualan + @KodeBarang + NamaBarang + Satuan + Qty + Harga + Bagian + NamaKaryawan + @KodeKaryawan + Nama Penerima +
+TlpPembeli + Alamat Karyawan + TlpKaryawan + KodeBagian
+
+
+2NF
+TrHeaderPenjualan :
+Namapembeli + @kodepembeli + alamatpembeli + @nomorpenjualan + tanggal + jenispenjualan +@kodejenispenjualan + bagian + namakaryawan + @kodekaryawan + namapenerima + telppembeli + alamatkaryawan + telpkaryawan + @kodebagian
+TrDetailPenjualan :
+@kodebarang + @nomor penjualan + qty  
+MsBarang :
+@kodebarang + namabarang + qty + satuanbarang + harga
+
+
+3NF
+MsPembeli : @kodepembeli + namapembeli + alamatpembeli + telppembeli
+MsKaryawan : @kodekaryawan  + namakaryawan + alamatkaryawan + telpkaryawan + #kodebagian
+MsBagian : @kodebagian + bagian
+MsBarang : @kodebarang + namabarang + qty + satuanbarang + harga
+TrHeaderPenjualan : @nomorpenjualan + tanggal + #kodepembeli + #kodekaryawan + #kodejenispenjualan + namapenerima
+TrJenisPenjualan : @kodejenispenjualan + jenispenjualan
+TrDetailPenjualan : #nomorpenjualan + qty + #kodebarang
